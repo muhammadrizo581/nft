@@ -1,6 +1,14 @@
 import { memo } from "react";
 import robot from "../../assets/robot.png";
 import trending_profile from "../../assets/trending-profile.svg";
+import it1 from "../../assets/it1.png"
+import it2 from "../../assets/it2.png"
+import it3 from "../../assets/it3.png"
+import qz1 from "../../assets/qz1.png"
+import qz2 from "../../assets/qz2.png"
+import qz3 from "../../assets/qz3.png"
+import rb2 from "../../assets/rb2.png"
+import rb3 from "../../assets/rb3.png"
 
 const Trending = () => {
   return (
@@ -16,18 +24,18 @@ const Trending = () => {
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8 max-w-6xl mx-auto">
           <div>
             <img
-              src={robot}
+              src={it1}
               alt="DSGN Animals"
               className="w-full h-72 object-cover rounded-2xl"
             />
             <div className="flex items-center justify-between mt-4">
               <img
-                src={robot}
+                src={it2}
                 alt="thumb"
                 className="w-[100px] h-[100px] object-cover rounded-xl"
               />
               <img
-                src={robot}
+                src={it3}
                 alt="thumb"
                 className="w-[100px] h-[100px] object-cover rounded-xl"
               />
@@ -50,20 +58,20 @@ const Trending = () => {
             </div>
           </div>
 
-          <div className="hidden md:block">
+          <div className="">
             <img
-              src={robot}
+              src={qz1}
               alt="Magic Mushrooms"
               className="w-full h-72 object-cover rounded-2xl"
             />
             <div className="flex items-center justify-between mt-4">
               <img
-                src={robot}
+                src={qz2}
                 alt="thumb"
                 className="w-[100px] h-[100px] object-cover rounded-xl"
               />
               <img
-                src={robot}
+                src={qz3}
                 alt="thumb"
                 className="w-[100px] h-[100px] object-cover rounded-xl"
               />
@@ -94,12 +102,12 @@ const Trending = () => {
             />
             <div className="flex items-center justify-between mt-4">
               <img
-                src={robot}
+                src={rb2}
                 alt="thumb"
                 className="w-[100px] h-[100px] object-cover rounded-xl"
               />
               <img
-                src={robot}
+                src={rb3}
                 alt="thumb"
                 className="w-[100px] h-[100px] object-cover rounded-xl"
               />
